@@ -1,0 +1,80 @@
+[
+    {
+        "skillId": 1,
+        "skillName": "Beginner Guitar Lessons",
+        "providerName": "Alex Martin",
+        "providerEmail": "alex@skillswap.com",
+        "price": 20,
+        "rating": 4.9,
+        "slotsAvailable": 3,
+        "description": "Acoustic guitar classes for complete beginners.",
+        "image": "https://cdn.pixabay.com/photo/2015/05/07/11/02/guitar-756326_1280.jpg",
+        "category": "Music",
+        "providerImage": "https://cdn.pixabay.com/photo/2016/11/21/12/42/beard-1845166_1280.jpg"
+    },
+    {
+        "skillId": 2,
+        "skillName": "Spoken English Practice",
+        "providerName": "Sara Hossain",
+        "providerEmail": "sara@skillswap.com",
+        "price": 10,
+        "rating": 4.9,
+        "slotsAvailable": 5,
+        "description": "Conversational English sessions for non-native speakers.",
+        "image": "https://cdn.pixabay.com/photo/2024/01/18/10/37/letter-tiles-8516698_1280.jpg",
+        "category": "Language",
+        "providerImage": "https://cdn.pixabay.com/photo/2022/09/16/13/07/generated-7458584_1280.jpg"
+    },
+    {
+        "skillId": 3,
+        "skillName": "Basic Python Programming",
+        "providerName": "David Kim",
+        "providerEmail": "david@skillswap.com",
+        "price": 25,
+        "rating": 4.9,
+        "slotsAvailable": 4,
+        "description": "Learn Python fundamentals including syntax, loops, and functions.",
+        "image": "https://i.ibb.co.com/677vQdF6/photo-1573496528681-9b0f4fb0c660.jpg",
+        "category": "Programming",
+        "providerImage": "https://cdn.pixabay.com/photo/2016/04/24/20/56/man-1350599_960_720.jpg"
+    },
+    {
+        "skillId": 4,
+        "skillName": "Watercolor Painting Techniques",
+        "providerName": "Lina Rodriguez",
+        "providerEmail": "lina@skillswap.com",
+        "price": 15,
+        "rating": 4.7,
+        "slotsAvailable": 2,
+        "description": "Explore watercolor basics and create your own art pieces.",
+        "image": "https://cdn.pixabay.com/photo/2016/11/29/08/58/hands-1868562_960_720.jpg",
+        "category": "Art",
+        "providerImage": "https://cdn.pixabay.com/photo/2017/04/01/21/06/portrait-2194457_1280.jpg"
+    },
+    {
+        "skillId": 5,
+        "skillName": "Yoga for Stress Relief",
+        "providerName": "Priya Patel",
+        "providerEmail": "priya@skillswap.com",
+        "price": 12,
+        "rating": 4.7,
+        "slotsAvailable": 6,
+        "description": "Gentle yoga sessions focused on relaxation and mindfulness.",
+        "image": "https://cdn.pixabay.com/photo/2022/07/19/11/33/yoga-7331860_960_720.jpg",
+        "category": "Wellness",
+        "providerImage": "https://cdn.pixabay.com/photo/2016/09/24/03/20/man-1690965_960_720.jpg"
+    },
+    {
+        "skillId": 6,
+        "skillName": "Digital Photography Basics",
+        "providerName": "Ethan Brown",
+        "providerEmail": "ethan@skillswap.com",
+        "price": 18,
+        "rating": 4.5,
+        "slotsAvailable": 3,
+        "description": "Learn to take stunning photos using your DSLR or smartphone.",
+        "image": "https://cdn.pixabay.com/photo/2014/08/29/07/22/photographer-430619_960_720.jpg",
+        "category": "Photography",
+        "providerImage": "https://cdn.pixabay.com/photo/2023/02/16/20/44/man-7794767_960_720.jpg"
+    }
+]
